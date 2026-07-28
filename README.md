@@ -3,7 +3,7 @@
 
 A pandas-based notebook that combines store, employee, and sales data to build a summary dashboard of total square footage, employee counts, and revenue **by city**.
 
-> Originally built as a Google Colab notebook (`AFM244_QUIZ4.ipynb`).
+> Originally built as a Google Colab notebook (`simple-dashboardpython.ipynb`).
 
 ## Overview
 
